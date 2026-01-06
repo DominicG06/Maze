@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MazeStart\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{249A4955-72F3-4B7B-B7E6-49F43B8871FA}|Maze\\Maze.vcxproj|D:\\MazeStart\\Maze\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{249A4955-72F3-4B7B-B7E6-49F43B8871FA}|Maze\\Maze.vcxproj|solutionrelative:Maze\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249A4955-72F3-4B7B-B7E6-49F43B8871FA}|Maze\\Maze.vcxproj|D:\\MazeStart\\Maze\\framework.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{249A4955-72F3-4B7B-B7E6-49F43B8871FA}|Maze\\Maze.vcxproj|solutionrelative:Maze\\framework.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\MazeStart\\Maze\\main.cpp",
+              "RelativeDocumentMoniker": "Maze\\main.cpp",
+              "ToolTip": "D:\\MazeStart\\Maze\\main.cpp",
+              "RelativeToolTip": "Maze\\main.cpp",
+              "ViewState": "AgIAAAsBAAAAAAAAAAAAADMAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T15:13:21.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "framework.cpp",
+              "DocumentMoniker": "D:\\MazeStart\\Maze\\framework.cpp",
+              "RelativeDocumentMoniker": "Maze\\framework.cpp",
+              "ToolTip": "D:\\MazeStart\\Maze\\framework.cpp",
+              "RelativeToolTip": "Maze\\framework.cpp",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAH0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T15:14:52.037Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
